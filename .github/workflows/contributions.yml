@@ -1,0 +1,46 @@
+name: Contribution graphics
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  graphics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#b35900&color_dots=#ebedf0,#b5e0d9,#6fc2b4,#2f9d8c,#0b7a6b
+            dist/snake-dark.svg?color_snake=#ffb454&color_dots=#161b22,#12403a,#1d6b60,#319787,#4fc3b0
+
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Keep the two landscape themes the README uses
+        run: |
+          sudo chown -R "$USER" dist
+          cp profile-3d-contrib/profile-night-rainbow.svg dist/landscape-dark.svg
+          cp profile-3d-contrib/profile-season-animate.svg dist/landscape.svg
+
+      - name: Publish to the output branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update contribution graphics"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

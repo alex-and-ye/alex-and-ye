@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" role="img" aria-label="Alexandr Yermakov. Machine learning for food safety, medical imaging and satellite data.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+#rv{animation:rv 14s linear infinite}
+@keyframes rv{0%{transform:scaleX(0)}50%,100%{transform:scaleX(1)}}
+.a{animation:a 14s linear infinite}@keyframes a{0%,14.9%{opacity:0}16.9%,100%{opacity:1}}
+.b{animation:b 14s linear infinite}@keyframes b{0%,42.6%{opacity:0}44.1%,100%{opacity:1}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2s ease-out infinite}
+@keyframes ring{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.all{animation:all 14s linear infinite}@keyframes all{0%,96%{opacity:1}99%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text x="0" y="46" font-size="44" font-weight="700" letter-spacing="-1" fill="#e6edf3">Alexandr Yermakov</text>
+<text x="1" y="80" font-size="19" fill="#9198a1">Machine learning for food safety, medical imaging and satellite data</text>
+<clipPath id="k"><rect id="rv" x="0" y="100" width="840" height="190"/></clipPath>
+<g class="all">
+<line x1="250" x2="840" y1="236" y2="236" stroke="#4fc3b0" stroke-width="1.5" stroke-dasharray="5 5" class="a"/>
+<text x="258" y="262" font-size="14" fill="#4fc3b0" class="a">baseline locked</text>
+<line x1="0" x2="840" y1="158" y2="158" stroke="#30363d" stroke-width="1.5"/>
+<text x="0" y="149" font-size="14" fill="#9198a1">6σ alert level</text>
+<text x="0" y="262" font-size="14" fill="#9198a1">learning what fresh looks like</text>
+<g clip-path="url(#k)" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0,233.4 L4,234.9 L8,237.3 L12,235.9 L16,233.1 L20,233.8 L24,235.4 L28,237.9 L32,234.8 L36,232.4 L40,234.9 L44,236.2 L48,239.4 L52,240.5 L56,239.0 L60,237.6 L64,242.5 L68,240.1 L72,237.3 L76,234.6 L80,235.2 L84,235.7 L88,235.1 L92,235.2 L96,236.0 L100,237.4 L104,239.3 L108,238.8 L112,234.3 L116,236.2 L120,233.2 L124,233.6 L128,231.2 L132,232.5 L136,231.9 L140,233.5 L144,241.1 L148,239.6 L152,240.3 L156,236.4 L160,235.6 L164,237.1 L168,236.6 L172,237.2 L176,237.1 L180,234.7 L184,236.2 L188,234.5 L192,238.8 L196,237.0 L200,238.1 L204,237.5 L208,239.1 L212,237.0 L216,238.8 L220,237.8 L224,239.9 L228,240.1 L232,239.3 L236,236.7 L240,238.1 L244,238.5 L248,241.3 L252,239.0 L256,239.3 L260,239.5 L264,239.1 L268,238.7 L272,238.3 L276,236.4 L280,234.2 L284,233.8 L288,235.7 L292,238.9 L296,240.2 L300,241.2 L304,241.4 L308,241.3 L312,240.2 L316,240.7 L320,243.1 L324,240.4 L328,237.7 L332,241.3 L336,240.1 L340,240.6 L344,240.7 L348,236.4 L352,240.7 L356,242.2 L360,239.9 L364,239.2 L368,237.3 L372,233.7 L376,232.5 L380,232.5 L384,233.9 L388,234.0 L392,232.4 L396,233.9 L400,230.3 L404,230.8 L408,231.7 L412,229.2 L416,224.0 L420,222.0 L424,222.8 L428,223.7 L432,226.3 L436,222.7 L440,222.0 L444,222.6 L448,221.2 L452,215.3 L456,217.5 L460,222.1 L464,222.4 L468,218.4 L472,216.3 L476,215.9 L480,220.2 L484,219.2 L488,217.1 L492,218.4 L496,215.7 L500,217.6 L504,213.4 L508,210.6 L512,210.8 L516,212.2 L520,211.4 L524,209.8 L528,204.0 L532,201.8 L536,200.3 L540,199.1 L544,200.3 L548,199.0 L552,200.2 L556,199.3 L560,197.5 L564,196.9 L568,196.9 L572,197.5 L576,194.9 L580,193.3 L584,189.5 L588,192.7 L592,194.4 L596,192.0 L600,189.3 L604,185.6 L608,185.5 L612,185.3 L616,189.0 L620,187.4 L624,183.7 L628,177.3 L632,180.6 L636,180.0 L640,175.6 L644,175.9 L648,172.0 L652,179.7 L656,179.9 L660,178.7 L664,175.9 L668,169.5 L672,168.8 L676,165.1 L680,166.6 L684,161.6 L688,160.3 L692,163.6 L696,166.5 L700,162.4 L704,158.4 L708,160.3 L712,161.3 L716,157.8" stroke="#e6edf3"/><path d="M716,157.8 L720,155.6 L724,153.8 L728,151.1 L732,149.9 L736,152.8 L740,153.4 L744,156.4 L748,153.7 L752,151.4 L756,147.6 L760,146.4 L764,142.7 L768,138.8 L772,140.8 L776,143.5 L780,143.8 L784,144.8 L788,142.9 L792,139.2 L796,137.9 L800,135.7 L804,132.2 L808,128.1 L812,125.3 L816,126.1 L820,126.6 L824,125.4 L828,128.1 L832,127.2 L836,127.0 L840,127.9" stroke="#ffb454"/></g>
+<g class="b"><circle cx="716" cy="157.8" r="8" fill="none" stroke="#ffb454" stroke-width="2" class="ring"/>
+<circle cx="716" cy="157.8" r="5" fill="#ffb454"/>
+<text x="702" y="141.8" font-size="15" font-weight="600" text-anchor="end" fill="#ffb454">spoilage caught</text></g>
+</g></svg>
